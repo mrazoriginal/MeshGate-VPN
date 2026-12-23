@@ -14,6 +14,7 @@ If you identify a security issue in the instructions, diagrams, or recommendatio
 - Describe the affected document and the relevant section.
 - Explain the potential impact and the conditions needed to reproduce the issue.
 - Prefer responsible disclosure.
+Email:mr.az.original@gmail.com
 
 ## Important
 
@@ -28,7 +29,7 @@ Do not submit Tailscale vulnerabilities or vulnerabilities in third-party produc
 
 ## محدوده
 
-MeshGate یک پروژه مستندات است. این پروژه سرویس VPN ارائه نمی‌کند، زیرساخت کاربران را مدیریت نمی‌کند و اپلیکیشن اختصاصی ندارد.
+ مش گیت یک پروژه مستندات است. این پروژه سرویس VPN ارائه نمی‌کند، زیرساخت کاربران را مدیریت نمی‌کند و اپلیکیشن اختصاصی ندارد.
 
 ## گزارش مشکل امنیتی در مستندات
 
@@ -38,6 +39,7 @@ MeshGate یک پروژه مستندات است. این پروژه سرویس VPN
 - سند و بخش آسیب‌دیده را مشخص کنید.
 - اثر احتمالی مشکل و شرایط لازم برای بازتولید آن را توضیح دهید.
 - افشای مسئولانه را در اولویت قرار دهید.
+Email:mr.az.original@gmail.com
 
 ## نکته مهم
 
