@@ -12,8 +12,7 @@ Contributions to improve clarity, correctness, accessibility, and translation qu
 - Keep gateway and client roles distinct.
 - Do not claim that all devices support exit-node hosting.
 - Preserve the English-first, Persian-second document structure.
-- Put a Persian navigation link at the top of every document.
-- Include an English return link near the beginning of every Persian section.
+- Include an English return link near the beginning of every language section.
 - Keep both language versions technically equivalent.
 - Keep commands, configuration values, and URLs identical across both languages.
 - Clearly label assumptions and platform/version dependencies.
