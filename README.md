@@ -1,0 +1,162 @@
+[فارسی — رفتن به نسخه فارسی](#readme-persian)
+
+# MeshGate VPN
+
+![MeshGate VPN logo](assets/logo.png)
+
+**A practical, device-independent method for using compatible devices as personal VPN exit gateways with Tailscale.**
+
+MeshGate VPN documents how to configure a compatible internet-connected device as an exit node and route another device's internet traffic through it.
+
+MeshGate is not a VPN application, a new VPN protocol, or an infrastructure provider. It is a collection of guides explaining how to use existing Tailscale functionality.
+
+## What it helps you do
+
+- Use a compatible VPS, Windows PC, or Linux machine as an exit node.
+- Route supported client devices through that exit node.
+- Understand the difference between a gateway device and a client device.
+- Configure and verify the connection.
+- Troubleshoot common connectivity and routing problems.
+- Understand the security, privacy, and performance trade-offs.
+
+## How it works
+
+MeshGate uses:
+
+- **Tailscale** for device coordination, identity, and network management.
+- **WireGuard** for encrypted network traffic.
+- **Exit nodes** to route a device's internet traffic through another device.
+
+Tailscale can establish direct peer-to-peer connections or use encrypted relay paths when direct connectivity is unavailable. The connection method can affect latency and throughput.
+
+## Documentation
+
+| Document | Purpose |
+|---|---|
+| `docs/architecture.md` | Overall architecture and device roles |
+| `docs/how-it-works.md` | Connection and traffic flow |
+| `docs/security-and-privacy.md` | Security and privacy considerations |
+| `docs/limitations.md` | Compatibility and operational limitations |
+| `docs/troubleshooting.md` | Common problems and diagnostic steps |
+| `guides/vps-advanced-setup.md` | VPS exit-node configuration |
+| `guides/windows-exit-node.md` | Windows exit-node configuration |
+| `guides/linux-exit-node.md` | Linux exit-node configuration |
+| `guides/mobile-clients.md` | Android and iOS client configuration |
+
+## Requirements
+
+- A Tailscale account and tailnet.
+- Tailscale installed on the gateway and client devices.
+- A supported device and operating system.
+- Permission to approve or use exit nodes in the tailnet.
+- A working internet connection on the gateway.
+
+Start here:
+
+- [Tailscale downloads](https://tailscale.com/download)
+- [Tailscale login](https://login.tailscale.com/)
+- [Official exit-node documentation](https://tailscale.com/docs/features/exit-nodes)
+
+## Important distinction
+
+A device that acts as an exit node provides the internet connection used by client devices. A client device selects and uses an available exit node.
+
+Not every device or operating system supports acting as an exit node. Check the relevant platform guide before choosing a gateway.
+
+## License
+
+This project's original documentation and diagrams are intended to use **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
+
+This license does not grant rights to third-party trademarks, logos, or materials. See `LICENSE` and the official [license text](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## Disclaimer
+
+This project is provided for educational and informational purposes only. Users are solely responsible for their configurations and use of this methodology. The author does not operate or control the VPN infrastructure and accepts no responsibility for misuse, security incidents, service interruptions, data loss, or consequences arising from its use. No guarantees are made regarding availability, performance, anonymity, privacy, or compatibility. Users must comply with applicable laws and third-party service terms. Use this method at your own risk.
+
+---
+
+<a id="readme-persian"></a>
+## نسخه فارسی — MeshGate VPN
+
+[English — بازگشت به نسخه انگلیسی](#meshgate-vpn)
+
+**روشی کاربردی و مستقل از نوع دستگاه برای استفاده از دستگاه‌های سازگار به‌عنوان دروازه خروجی VPN شخصی با کمک Tailscale.**
+
+MeshGate VPN مستند می‌کند که چگونه می‌توان یک دستگاه سازگار و متصل به اینترنت را به‌عنوان Exit Node پیکربندی کرد و ترافیک اینترنت دستگاه دیگری را از طریق آن عبور داد.
+
+MeshGate یک اپلیکیشن VPN، پروتکل VPN جدید یا ارائه‌دهنده زیرساخت نیست. این پروژه مجموعه‌ای از راهنماها برای استفاده از قابلیت‌های موجود Tailscale است.
+
+## این پروژه چه کمکی می‌کند؟
+
+- استفاده از VPS، رایانه Windows یا دستگاه Linux سازگار به‌عنوان Exit Node.
+- هدایت ترافیک اینترنت دستگاه‌های کلاینت از طریق Exit Node.
+- شناخت تفاوت دستگاه دروازه و دستگاه کلاینت.
+- پیکربندی و بررسی اتصال.
+- عیب‌یابی مشکلات رایج اتصال و مسیریابی.
+- شناخت ملاحظات امنیتی، حریم خصوصی و عملکرد.
+
+## نحوه کار
+
+MeshGate از فناوری‌های زیر استفاده می‌کند:
+
+- **Tailscale** برای هماهنگی دستگاه‌ها، هویت و مدیریت شبکه.
+- **WireGuard** برای رمزنگاری ترافیک شبکه.
+- **Exit Node** برای هدایت ترافیک اینترنت یک دستگاه از طریق دستگاه دیگر.
+
+Tailscale می‌تواند اتصال مستقیم بین دستگاه‌ها برقرار کند یا در صورت امکان‌ناپذیر بودن اتصال مستقیم، از مسیرهای رله‌شده و رمزنگاری‌شده استفاده کند. نوع اتصال می‌تواند بر تأخیر و سرعت تأثیر بگذارد.
+
+## مستندات
+
+| سند | کاربرد |
+|---|---|
+| `docs/architecture.md` | معماری کلی و نقش دستگاه‌ها |
+| `docs/how-it-works.md` | نحوه اتصال و جریان ترافیک |
+| `docs/security-and-privacy.md` | ملاحظات امنیتی و حریم خصوصی |
+| `docs/limitations.md` | محدودیت‌های سازگاری و عملیاتی |
+| `docs/troubleshooting.md` | مشکلات رایج و مراحل عیب‌یابی |
+| `guides/vps-advanced-setup.md` | راه‌اندازی Exit Node روی VPS |
+| `guides/windows-exit-node.md` | راه‌اندازی Exit Node روی Windows |
+| `guides/linux-exit-node.md` | راه‌اندازی Exit Node روی Linux |
+| `guides/mobile-clients.md` | راه‌اندازی کلاینت‌های Android و iOS |
+
+## پیش‌نیازها
+
+- حساب Tailscale و یک tailnet.
+- نصب Tailscale روی دستگاه دروازه و دستگاه‌های کلاینت.
+- دستگاه و سیستم‌عامل پشتیبانی‌شده.
+- مجوز تأیید یا استفاده از Exit Node در tailnet.
+- اتصال اینترنت فعال روی دستگاه دروازه.
+
+از اینجا شروع کنید:
+
+- [دریافت Tailscale](https://tailscale.com/download)
+- [ورود به Tailscale](https://login.tailscale.com/)
+- [مستندات رسمی Exit Node](https://tailscale.com/docs/features/exit-nodes)
+
+## یک تفاوت مهم
+
+دستگاهی که به‌عنوان Exit Node عمل می‌کند، اتصال اینترنت مورد استفاده دستگاه‌های کلاینت را فراهم می‌کند. دستگاه کلاینت، Exit Node در دسترس را انتخاب کرده و از آن استفاده می‌کند.
+
+همه دستگاه‌ها یا سیستم‌عامل‌ها قابلیت فعالیت به‌عنوان Exit Node را ندارند. پیش از انتخاب دستگاه دروازه، راهنمای مربوط به همان پلتفرم را بررسی کنید.
+
+## مجوز
+
+قرار است مستندات و نمودارهای اصلی این پروژه تحت مجوز **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** منتشر شوند.
+
+این مجوز حقوق مربوط به علائم تجاری، لوگوها یا محتوای متعلق به اشخاص ثالث را اعطا نمی‌کند. فایل `LICENSE` و [متن رسمی مجوز](https://creativecommons.org/licenses/by-nc-sa/4.0/) را مطالعه کنید.
+
+## سلب مسئولیت
+
+این پروژه صرفاً با اهداف آموزشی و اطلاع‌رسانی ارائه شده است.
+
+مسئولیت کامل نحوه پیکربندی، راه‌اندازی و استفاده از روش‌های توضیح‌داده‌شده در این مخزن بر عهده خود کاربران است.
+
+نویسنده هیچ‌گونه زیرساخت VPN را ارائه، مدیریت یا کنترل نمی‌کند و در قبال ترافیک شبکه، سوءاستفاده، حوادث امنیتی، قطعی سرویس، از دست رفتن اطلاعات یا پیامدهای ناشی از استفاده از این مستندات مسئولیتی نمی‌پذیرد.
+
+هیچ تضمینی در خصوص دسترس‌پذیری، عملکرد، ناشناس‌ماندن، حریم خصوصی یا سازگاری ارائه نمی‌شود.
+
+کاربران موظف‌اند قوانین قابل اجرا و شرایط استفاده سرویس‌های مورد استفاده خود را رعایت کنند.
+
+استفاده از این روش کاملاً با مسئولیت خود کاربر است.
+
+---
