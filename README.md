@@ -4,6 +4,19 @@
 
 ![MeshGate VPN logo](assets/logo.png)
 
+### 🌐 اینترنت آزادتر، اتصال هوشمندتر، کنترل بیشتر!
+
+مش گیت راهی برای تبدیل دستگاه‌های سازگار شما به دروازه‌های خروجی اینترنت شخصی است؛ از رایانه خانگی گرفته تا سرور VPS.
+
+با تکیه بر قابلیت‌های **Tailscale و WireGuard**، می‌توانید دستگاه‌های خود را به یک شبکه خصوصی متصل کنید و ترافیک اینترنت را از طریق دستگاه موردنظرتان عبور دهید.
+
+🔹 بدون نیاز به ساخت پروتکل VPN اختصاصی  
+🔹 بدون وابستگی اجباری به یک ارائه‌دهنده VPS  
+🔹 قابل استفاده با دستگاه‌های سازگار در موقعیت‌های مختلف  
+🔹 همراه با راهنماهای راه‌اندازی، امنیت و عیب‌یابی
+
+**یک شبکه خصوصی، چندین دستگاه، یک دروازه خروجی تحت کنترل شما.**
+
 **A practical, device-independent method for using compatible devices as personal VPN exit gateways with Tailscale.**
 
 MeshGate VPN documents how to configure a compatible internet-connected device as an exit node and route another device's internet traffic through it.
