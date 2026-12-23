@@ -29,19 +29,33 @@ MeshGate uses:
 
 Tailscale can establish direct peer-to-peer connections or use encrypted relay paths when direct connectivity is unavailable. The connection method can affect latency and throughput.
 
+## Visual overview
+
+### Quick start
+
+![MeshGate VPN quick-start guide](assets/quick-start.jpeg)
+
+### Architecture
+
+![MeshGate VPN architecture diagram](diagrams/architecture.png)
+
+### Traffic flow
+
+![MeshGate VPN traffic-flow diagram](diagrams/traffic-flow.jpeg)
+
 ## Documentation
 
 | Document | Purpose |
 |---|---|
-| `docs/architecture.md` | Overall architecture and device roles |
-| `docs/how-it-works.md` | Connection and traffic flow |
-| `docs/security-and-privacy.md` | Security and privacy considerations |
-| `docs/limitations.md` | Compatibility and operational limitations |
-| `docs/troubleshooting.md` | Common problems and diagnostic steps |
-| `guides/vps-advanced-setup.md` | VPS exit-node configuration |
-| `guides/windows-exit-node.md` | Windows exit-node configuration |
-| `guides/linux-exit-node.md` | Linux exit-node configuration |
-| `guides/mobile-clients.md` | Android and iOS client configuration |
+| [Architecture](docs/architecture.md) | Overall architecture and device roles |
+| [How it works](docs/how-it-works.md) | Connection and traffic flow |
+| [Security and privacy](docs/security-and-privacy.md) | Security and privacy considerations |
+| [Limitations](docs/limitations.md) | Compatibility and operational limitations |
+| [Troubleshooting](docs/troubleshooting.md) | Common problems and diagnostic steps |
+| [Advanced VPS setup](guides/vps-advanced-setup.md) | VPS exit-node configuration |
+| [Windows exit node](guides/windows-exit-node.md) | Windows exit-node configuration |
+| [Linux exit node](guides/linux-exit-node.md) | Linux exit-node configuration |
+| [Mobile clients](guides/mobile-clients.md) | Android and iOS client configuration |
 
 ## Requirements
 
@@ -65,9 +79,15 @@ Not every device or operating system supports acting as an exit node. Check the 
 
 ## License
 
-This project's original documentation and diagrams are intended to use **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
+Unless otherwise noted, the original documentation and diagrams in this repository are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
-This license does not grant rights to third-party trademarks, logos, or materials. See `LICENSE` and the official [license text](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+This license does not grant rights to third-party trademarks, logos, screenshots, or materials not owned by the project author. Those remain subject to their respective rights and licenses. See [LICENSE](LICENSE) and the official [license text](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## Repository policies and contribution
+
+- [License](LICENSE) — licensing terms for original project documentation and diagrams.
+- [Security policy](SECURITY.md) — how to report security-related concerns.
+- [Contribution guidelines](CONTRIBUTING.md) — how to propose documentation improvements.
 
 ## Disclaimer
 
@@ -105,19 +125,33 @@ MeshGate از فناوری‌های زیر استفاده می‌کند:
 
 Tailscale می‌تواند اتصال مستقیم بین دستگاه‌ها برقرار کند یا در صورت امکان‌ناپذیر بودن اتصال مستقیم، از مسیرهای رله‌شده و رمزنگاری‌شده استفاده کند. نوع اتصال می‌تواند بر تأخیر و سرعت تأثیر بگذارد.
 
+## نمای کلی تصویری
+
+### راه‌اندازی سریع
+
+![راهنمای شروع سریع MeshGate VPN](assets/quick-start.jpeg)
+
+### معماری
+
+![نمودار معماری MeshGate VPN](diagrams/architecture.png)
+
+### جریان ترافیک
+
+![نمودار جریان ترافیک MeshGate VPN](diagrams/traffic-flow.jpeg)
+
 ## مستندات
 
 | سند | کاربرد |
 |---|---|
-| `docs/architecture.md` | معماری کلی و نقش دستگاه‌ها |
-| `docs/how-it-works.md` | نحوه اتصال و جریان ترافیک |
-| `docs/security-and-privacy.md` | ملاحظات امنیتی و حریم خصوصی |
-| `docs/limitations.md` | محدودیت‌های سازگاری و عملیاتی |
-| `docs/troubleshooting.md` | مشکلات رایج و مراحل عیب‌یابی |
-| `guides/vps-advanced-setup.md` | راه‌اندازی Exit Node روی VPS |
-| `guides/windows-exit-node.md` | راه‌اندازی Exit Node روی Windows |
-| `guides/linux-exit-node.md` | راه‌اندازی Exit Node روی Linux |
-| `guides/mobile-clients.md` | راه‌اندازی کلاینت‌های Android و iOS |
+| [معماری](docs/architecture.md) | معماری کلی و نقش دستگاه‌ها |
+| [نحوه کار](docs/how-it-works.md) | نحوه اتصال و جریان ترافیک |
+| [امنیت و حریم خصوصی](docs/security-and-privacy.md) | ملاحظات امنیتی و حریم خصوصی |
+| [محدودیت‌ها](docs/limitations.md) | محدودیت‌های سازگاری و عملیاتی |
+| [عیب‌یابی](docs/troubleshooting.md) | مشکلات رایج و مراحل عیب‌یابی |
+| [راه‌اندازی پیشرفته VPS](guides/vps-advanced-setup.md) | راه‌اندازی Exit Node روی VPS |
+| [Exit Node در Windows](guides/windows-exit-node.md) | راه‌اندازی Exit Node روی Windows |
+| [Exit Node در Linux](guides/linux-exit-node.md) | راه‌اندازی Exit Node روی Linux |
+| [کلاینت‌های موبایل](guides/mobile-clients.md) | راه‌اندازی کلاینت‌های Android و iOS |
 
 ## پیش‌نیازها
 
@@ -141,9 +175,15 @@ Tailscale می‌تواند اتصال مستقیم بین دستگاه‌ها �
 
 ## مجوز
 
-قرار است مستندات و نمودارهای اصلی این پروژه تحت مجوز **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** منتشر شوند.
+مگر آنکه خلاف آن ذکر شده باشد، مستندات و نمودارهای اصلی این مخزن تحت مجوز **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** منتشر می‌شوند.
 
-این مجوز حقوق مربوط به علائم تجاری، لوگوها یا محتوای متعلق به اشخاص ثالث را اعطا نمی‌کند. فایل `LICENSE` و [متن رسمی مجوز](https://creativecommons.org/licenses/by-nc-sa/4.0/) را مطالعه کنید.
+این مجوز حقوق استفاده از علائم تجاری، لوگوها، اسکرین‌شات‌ها یا محتوای متعلق به اشخاص ثالث را اعطا نمی‌کند. این موارد تابع حقوق و مجوزهای مربوط به خود هستند. فایل [LICENSE](LICENSE) و [متن رسمی مجوز](https://creativecommons.org/licenses/by-nc-sa/4.0/) را مطالعه کنید.
+
+## سیاست‌های مخزن و مشارکت
+
+- [مجوز](LICENSE) — شرایط مجوز برای مستندات و نمودارهای اصلی پروژه.
+- [سیاست امنیتی](SECURITY.md) — نحوه گزارش نگرانی‌های مرتبط با امنیت.
+- [راهنمای مشارکت](CONTRIBUTING.md) — نحوه پیشنهاد بهبودهای مستندات.
 
 ## سلب مسئولیت
 
